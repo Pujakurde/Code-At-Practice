@@ -1,0 +1,13 @@
+{
+    "connectionDetails":{
+        "host":"localhost",
+        "port" : 3306,
+        "database":"demodb",
+        "user":"root",
+        "password":"Success@1234#"
+    },
+    "applicationPort":9998,
+    "jwt":{
+        "secretKey":"1234567890qwertyuiop"
+    }
+}

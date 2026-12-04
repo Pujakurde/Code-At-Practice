@@ -1,0 +1,21 @@
+nodejs 
+ |
+ |-> server
+ |		| -> express
+ |		| -> mysql/2
+ |		| -> cors 
+ |		| -> config
+ |		| -> jsonwebtoken
+			
+		authenticate by jwt (get   |post  |put    | delete)
+							(select|insert|update | delete)
+							
+							
+		take the token and go to the emps 
+		
+		
+		
+ |-> client 
+		|-> axios
+		|-> react-router-dom
+		|-> bootstrap

@@ -1,0 +1,9 @@
+{
+    "connectionDetails":{
+        "host":"localhost",
+        "port":3306,
+        "user":"root",
+        "password":"Success@1234#",
+        "database":"test"
+    }
+}

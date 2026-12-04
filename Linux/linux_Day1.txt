@@ -1,0 +1,105 @@
+//1. create file of f1,f2,f3,f4,f5 of 0 bytes
+$ touch f1 f2 f3 f4 f5
+
+//2. create file of f1 of 0 byte
+$touch f1
+
+//3. create file of f11,f12,f13 of 0 bytes
+$ touch f11 f12 f13
+
+//4. list all file in current directory
+$ls
+f1  f11  f12  f13  f2  f3  f4  f5
+
+// 5. create file Country with content
+$ cat > Country
+India
+Germany
+Ireland
+Italy
+France
+
+//6. display content
+$ cat Country
+India
+Germany
+Ireland
+Italy
+France
+
+//7. execute ls-1 
+$ ls -l
+total 4
+-rw-rw-r-- 1 ac73 ac73 35 Nov 24 16:29 Country
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:18 f1
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:22 f11
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:22 f12
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:22 f13
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:14 f2
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:14 f3
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:14 f4
+-rw-rw-r-- 1 ac73 ac73  0 Nov 24 16:14 f5
+
+
+
+//8. Another file MoreCountries 
+$ cat > MoreCountries
+Nepal
+China
+Sri Lanka
+Japan
+Portugual
+
+//9. display content
+$ cat MoreCountries
+Nepal
+China
+Sri Lanka
+Japan
+Portugual
+
+//10. list content
+$ ls
+
+//11. clear the screen
+$ clear
+
+//12. list all dir content
+$ ls -l
+
+//13. display only day of system date
+$ date +%a
+Tue
+
+$ date +%A
+Tuesday
+
+//14. display only month of system date
+$ date +%b
+Nov
+
+$ date +%B
+November
+
+
+//15. Display long listing
+ls -l
+
+//16. make directory CDAC
+mkdir CDAC
+//17. Add 2 more names in newCountry
+$ cat Country MoreCountries >NewCountry
+$ cat NewCountry
+India
+Germany
+Ireland
+Italy
+France
+Nepal
+China
+Sri Lanka
+Japan
+Portugual
+$ cat >> NewCountry
+Canada
+USA
