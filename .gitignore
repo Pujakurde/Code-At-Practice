@@ -9,9 +9,14 @@
 bin/
 *.class
 
-# C# / .NET build output
-obj/
-*.exe
+# C# / .NET build artifacts
+**/bin/
+**/obj/
+**/.vs/
+*.dll
+*.cache
+*.slnx
+*.csproj
 
 # Visual Studio generated files
 .vs/
@@ -39,3 +44,7 @@ Java/Book/javabook.pdf
 
 # Node.js dependencies
 node_modules/
+# C# project and solution files
+*.slnx
+*.csproj
+*.exe
