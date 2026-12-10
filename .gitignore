@@ -13,10 +13,12 @@ bin/
 **/bin/
 **/obj/
 **/.vs/
+*.exe
 *.dll
 *.cache
-*.slnx
 *.csproj
+*.sln
+*.slnx
 
 # Visual Studio generated files
 .vs/
@@ -32,6 +34,9 @@ bin/
 *.user
 *.VC.db
 *.VC.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.json
 
 # Archives and logs
 *.zip
@@ -44,7 +49,3 @@ Java/Book/javabook.pdf
 
 # Node.js dependencies
 node_modules/
-# C# project and solution files
-*.slnx
-*.csproj
-*.exe
