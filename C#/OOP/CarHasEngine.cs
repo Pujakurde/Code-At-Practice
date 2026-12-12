@@ -7,7 +7,7 @@ namespace OOP
 {
     internal class Association
     {
-        static void Main6(string[] args)
+        static void Main5(string[] args)
         {
             Engine e = new Engine() { cc = 2000 };
             Car c = new Car() { Color = "Black", Make = "Toyota", engine = e };
