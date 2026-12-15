@@ -6,7 +6,7 @@ namespace LINQDemo
 {
     internal class ListName
     {
-        static void Main(string[] args)
+        static void Main2(string[] args)
         {
             List<string> list = new List<string>();
             list.Add("Orange");
