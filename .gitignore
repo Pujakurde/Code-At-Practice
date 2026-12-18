@@ -49,3 +49,6 @@ Java/Book/javabook.pdf
 
 # Node.js dependencies
 node_modules/
+
+# ASP.NET Core - downloaded frontend libraries
+**/wwwroot/lib/
