@@ -1,0 +1,98 @@
+﻿@model MVCAppDemo.Models.Student
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Razor Practical</title>
+	</head>
+	<body>
+		<h1>Welcome to Student Management</h1>
+		<hr/>
+		<!--Q1.Inline Expression-->
+		<h2>Q1.Inline Expression</h2>
+		<p>Current Date and Time: @DateTime.Now</p>
+		<p>Name: @Model.Name</p>
+		<p>Current Year: @DateTime.Now.Year</p>
+		<hr/>
+		<!--Q2.Razor Code Block-->
+			<h2>Q2.Razor Code Block</h2>
+			@{
+					int a = 10;
+					int b = 20;
+					int sum = a + b;
+					int difference = a - b;
+					int product = a * b;
+			
+			}
+			<p>First Number: @a</p>
+			<p>Second Number:  @b</p>
+			<p>Sum: @sum</p>
+			<p>Difference: @difference</p>
+			<p>Product: @product</p>
+		<hr />
+			
+			<!--Q3.Razor & html Comments-->
+				<!--Html comments-->
+				@*
+					Razor Comment
+				*@
+		<hr />
+		<!--Q4.If-else Condition-->
+		<h2>Q4.If-else Condition</h2>
+		
+		<p>Marks: @Model.Marks</p>
+		@if(Model.Marks >=35){
+			<p>Pass</p>
+		}
+		else
+		{
+			<p>Fail</p>
+		}
+	
+		<hr />
+		<!--Q5.Number print usingFor Loop-->
+		<h2>Number print using for loop </h2>
+		
+			<p>Number: </p>
+			@for(int i = 1; i <= 10; i++)
+			{
+				@:<li>@i</li>
+			}
+		<hr />
+		<!-- Q5. Number print using For Loop -->
+		<h2>Number print using for loop in table</h2>
+
+		<table border="1" cellpadding="5" cellspacing="0">
+			<thead>
+				<tr>
+					<th>Number</th>
+				</tr>
+			</thead>
+			<tbody>
+				@for (int i = 1; i <= 10; i++)
+				{
+					<tr>
+						<td>@i</td>
+					</tr>
+				}
+			</tbody>
+		</table>
+
+		<hr/>
+		<!--Q6.Foreach Loop list -->
+		<h2>List print using foreach loop </h2>
+	
+			@{
+			string[] cities = { "Pune", "Mumbai", "Delhi", "Nagpur" };
+			}
+
+			<ul>
+				@foreach(var c in cities)
+				{
+				@:<li>@c</li>
+				}
+			</ul>
+			
+		<hr />
+	</body>
+</html>
+
