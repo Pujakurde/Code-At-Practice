@@ -3,8 +3,12 @@
 namespace DelegatesDemo
 {
     public delegate void MyDel(string s);
+    internal class DelSingleClass
+    {
 
-    internal class DelegateClass
+
+    }
+    internal class DelMultiClass
     {
         public static void Upper(string s)
         {
@@ -28,14 +32,14 @@ namespace DelegatesDemo
         static void Main(string[] args)
         {
           
-            MyDel d = DelegateClass.Upper;
+            MyDel d = DelMultiClass.Upper;
             d("Hello World");
 
             //Invoke() method
             d.Invoke("Hello Again");
 
-            
-            DelegateClass n = new DelegateClass();
+
+            DelMultiClass n = new DelMultiClass();
             MyDel d2 = new MyDel(n.Lower);
             d2 += n.Print;
             d2("Multicast Test");
