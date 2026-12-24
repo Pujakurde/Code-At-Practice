@@ -51,4 +51,4 @@ Java/Book/javabook.pdf
 node_modules/
 
 # ASP.NET Core - downloaded frontend libraries
-**/wwwroot/lib/
+**/wwwroot/lib/ADV_JAVA/Servers/
