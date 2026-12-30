@@ -43,13 +43,29 @@ public class GetProductServlets extends HttpServlet {
 		rd.include(request, response);
 
 		try {
-			// Change 'product' to 'products' if your table name in MySQL Workbench is plural
+			
 			ps = con.prepareStatement("select * from product where cat_id = ?");
 			ps.setInt(1, catId);
 			rs = ps.executeQuery();
 
 			out.print("<h2>Select Product:</h2>");
+			out.print("<form action='addtocart' method='post'>");
+
 			out.print("<select name='product'>");
+
+			while (rs.next()) {
+			    out.print("<option value='" + rs.getInt("p_id") + "'>"
+			        + rs.getString("p_name") + "</option>");
+			}
+
+			out.print("</select>");
+
+			out.print("<br/><br/>");
+
+			out.print("<input type='submit' value='Add to Cart'/>");
+
+			out.print("</form>");
+			
 			while (rs.next()) {
 				out.print("<option value='" + rs.getInt("p_id") + "'>" + rs.getString("p_name") + "</option>");
 			}
